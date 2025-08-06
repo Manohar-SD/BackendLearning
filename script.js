@@ -1,2 +1,4 @@
-const data = require("./math");
-console.log(data);
+const fruits = require("./Fruits");
+console.log(fruits);
+
+
